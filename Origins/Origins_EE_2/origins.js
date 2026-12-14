@@ -6,4 +6,5 @@ const lightningNav = document.querySelector('.lightning_nav');
 const windNav = document.querySelector('.wind_nav');
 
 const cloneNav = headerNav.cloneNode(true);
-fireNav.appendChild(cloneNav);
+// No page has a .fire_nav yet, so skip it instead of stopping with an error.
+fireNav?.appendChild(cloneNav);
