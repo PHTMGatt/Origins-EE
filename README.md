@@ -14,7 +14,7 @@ Open `Origins/Origins_EE_2/main_index.html` in a browser. There is nothing to in
 
 | Folder | What it is |
 |---|---|
-| `Origins/Origins_EE_2` | Second version: five linked pages sharing one stylesheet. Open this one. |
+| `Origins/Origins_EE_2` | Second version: five linked pages sharing one set of stylesheets (`reset.css` and `style.css`, plus `staffs.css` on the four staff pages). Open this one. |
 | `Origins/Origins_EE` | First version: each page has its own copy of the styles and photos |
 | `Origins/Origins EE Photos` | Source pictures |
 
